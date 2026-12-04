@@ -132,7 +132,7 @@ export default defineConfig({
         text: '0.x',
         items: [{ text: '0.x (current)', link: '/' }],
       },
-      { text: 'Benchmarks', link: 'https://github.com/laravelv/laravel-go-bench' },
+      { text: 'Benchmarks', link: 'https://github.com/laravelv/benchmark' },
     ],
 
     sidebar,
