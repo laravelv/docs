@@ -1,0 +1,93 @@
+{
+  "name": "V",
+  "scopeName": "source.v",
+  "fileTypes": ["v", "vv", "vsh"],
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#attributes" },
+    { "include": "#keywords" },
+    { "include": "#types" },
+    { "include": "#constants" },
+    { "include": "#numbers" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        { "name": "comment.line.double-slash.v", "match": "//.*$" },
+        {
+          "name": "comment.block.v",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.v",
+          "begin": "'",
+          "end": "'",
+          "patterns": [
+            { "name": "constant.character.escape.v", "match": "\\\\." },
+            {
+              "name": "meta.embedded.interpolation.v",
+              "begin": "\\$\\{",
+              "end": "}",
+              "patterns": [{ "include": "$self" }]
+            }
+          ]
+        },
+        {
+          "name": "string.quoted.other.raw.v",
+          "begin": "`",
+          "end": "`"
+        },
+        {
+          "name": "string.quoted.single.rune.v",
+          "match": "`[^`]`"
+        }
+      ]
+    },
+    "attributes": {
+      "patterns": [
+        {
+          "name": "storage.modifier.attribute.v",
+          "match": "@\\[?[a-zA-Z_][a-zA-Z0-9_: ;]*\\]?"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.v",
+          "match": "\\b(as|assert|break|const|continue|defer|else|enum|fn|for|go|goto|if|implements|import|in|interface|is|lock|match|module|mut|none|or|pub|return|rlock|select|shared|sizeof|spawn|static|struct|type|union|unsafe)\\b"
+        }
+      ]
+    },
+    "types": {
+      "patterns": [
+        {
+          "name": "storage.type.v",
+          "match": "\\b(any|bool|byte|cstring|f32|f64|i8|i16|i32|i64|int|isize|rune|string|u8|u16|u32|u64|usize|voidptr)\\b"
+        }
+      ]
+    },
+    "constants": {
+      "patterns": [
+        {
+          "name": "constant.language.v",
+          "match": "\\b(true|false|none)\\b"
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.v",
+          "match": "\\b(0[xX][0-9a-fA-F_]+|0[oO][0-7_]+|0[bB][01_]+|[0-9][0-9_]*(\\.[0-9_]+)?)\\b"
+        }
+      ]
+    }
+  }
+}
