@@ -63,19 +63,19 @@ Laravel V is a [GitHub organization](https://github.com/laravelv) of small,
 focused repositories — one framework, one app skeleton, one package per
 concern:
 
-| Repo | What it is |
-| ---- | ---------- |
-| [laravelv/laravel](https://github.com/laravelv/laravel) | Application skeleton — `bootstrap/`, `routes/`, `handlers/`, `models/`, `providers/`, `commands/`, tests |
-| [laravelv/framework](https://github.com/laravelv/framework) | Reusable `laravel` module — container, router, ORM, validation, cache, auth, queues, and more (consumed via `.vmodules/laravel`) |
-| [laravelv/validation](https://github.com/laravelv/validation) | Pipe-rule validation engine + custom-rule registry |
-| [laravelv/cache](https://github.com/laravelv/cache) | Memory, file, and tagged cache stores |
-| [laravelv/session](https://github.com/laravelv/session) | Session store |
-| [laravelv/filesystem](https://github.com/laravelv/filesystem) | Local-disk filesystem abstraction |
-| [laravelv/mail](https://github.com/laravelv/mail) | Mailables with log and SMTP drivers |
-| [laravelv/broadcasting](https://github.com/laravelv/broadcasting) | WebSocket broadcasting with channel authorization |
-| [laravelv/workflows](https://github.com/laravelv/workflows) | Durable, checkpointed multi-step workflows |
-| [laravelv/benchmark](https://github.com/laravelv/benchmark) | Continuous Laravel V vs Laravel Go load benchmarks |
-| [laravelv/docs](https://github.com/laravelv/docs) | This site — version-matched guides (also bundled in `framework/docs` and the skeleton `docs/`) |
+| Repo | Import | What it is |
+| ---- | ------ | ---------- |
+| [laravelv/laravel](https://github.com/laravelv/laravel) | — (app skeleton) | `bootstrap/`, `routes/`, `handlers/`, `models/`, `providers/`, `commands/`, tests |
+| [laravelv/framework](https://github.com/laravelv/framework) | `import laravel` | Reusable `laravel` module — container, router, ORM, validation, cache, auth, queues, and more (consumed via `.vmodules/laravel`) |
+| [laravelv/validation](https://github.com/laravelv/validation) | `import laravelv.validation` | Pipe-rule validation engine + custom-rule registry |
+| [laravelv/cache](https://github.com/laravelv/cache) | `import laravelv.cache` | Memory, file, and tagged cache stores |
+| [laravelv/session](https://github.com/laravelv/session) | `import laravelv.session` | Session store |
+| [laravelv/filesystem](https://github.com/laravelv/filesystem) | `import laravelv.filesystem` | Local-disk filesystem abstraction |
+| [laravelv/mail](https://github.com/laravelv/mail) | `import laravelv.mail` | Mailables with log and SMTP drivers |
+| [laravelv/broadcasting](https://github.com/laravelv/broadcasting) | `import laravelv.broadcasting` | WebSocket broadcasting with channel authorization |
+| [laravelv/workflows](https://github.com/laravelv/workflows) | `import laravelv.workflows` | Durable, checkpointed multi-step workflows |
+| [laravelv/benchmark](https://github.com/laravelv/benchmark) | — (CI scripts) | Continuous Laravel V vs Laravel Go load benchmarks |
+| [laravelv/docs](https://github.com/laravelv/docs) | — (this site) | Version-matched guides (also bundled in `framework/docs` and the skeleton `docs/`) |
 
 New apps start from the skeleton:
 
