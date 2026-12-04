@@ -161,8 +161,9 @@ directly as call arguments (storing them in variables mis-compiles).
 
 Web, API, and channel routes live in separate files mirroring Laravel Go:
 `routes/web.v` (browser), `routes/api.v` (stateless `/api/*`),
-`routes/channels.v` (broadcasting auth). `bootstrap.options()` wires all
-three plus the `/up` health route.
+`routes/channels.v` (broadcasting auth). `bootstrap.boot()` calls all three
+directly (plus the `/up` health route); the router and config arrive as
+explicit parameters.
 
 ## Fallback Routes
 
@@ -175,7 +176,7 @@ r.fallback(laravel.not_found_handler)
 
 ## OpenAPI Generation
 
-`routes()` feeds directly into OpenAPI generation — see [OpenAPI(../the-basics/responses.md#openapi-generation).
+`routes()` feeds directly into OpenAPI generation — see [OpenAPI](../the-basics/responses.md#openapi-generation).
 
 ```v
 mut r := app.mut_router()

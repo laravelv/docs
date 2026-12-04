@@ -71,4 +71,4 @@ v run . make:model Task
 
 This writes `app/controllers/task_controller.v` and `app/models/task.v` stubs. Expand them with `index / show / store / update / destroy` methods as your API grows.
 
-Next: [Requests & Responses](../the-basics/requests.md) · [Validation(../the-basics/validation.md) · [Routing](routing.md)
+Next: [Requests & Responses](../the-basics/requests.md) · [Validation](../the-basics/validation.md) · [Routing](routing.md)

@@ -83,4 +83,4 @@ html := laravel.new_view().render('posts.html', {'count': '3'})
 
 Verify: `v test tests/`, `v run . route:list`, open `http://localhost:8080/posts`.
 
-Next: [Tutorial: API + Auth(api-auth.md) · [Routing](../the-basics/routing.md)
+Next: [Tutorial: API + Auth](api-auth.md) · [Routing](../the-basics/routing.md)

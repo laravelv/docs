@@ -69,4 +69,4 @@ Tokens are `payload.signature` strings verified with `verify_token() ?string`. S
 - Blade directives — views are `{{ key }}` templates; logic lives in controllers.
 - Service container auto-wiring — every binding is an explicit `app.bind[T]()`.
 
-Next: [Introduction(../index.md) · [Architecture](../packages/container.md)
+Next: [Introduction](../index.md) · [Architecture](../packages/container.md)
