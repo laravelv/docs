@@ -127,6 +127,7 @@ export default defineConfig({
     siteTitle: 'Laravel V Docs',
 
     nav: [
+      { text: 'Home', link: 'https://laravelv.github.io/' },
       { text: 'Guide', link: '/getting-started/installation', activeMatch: '^/(getting-started|the-basics|digging-deeper|security|frontend|packages|tutorials)/' },
       {
         text: '0.x',
