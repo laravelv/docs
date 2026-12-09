@@ -81,6 +81,7 @@ const sidebar = [
       { text: 'Facades', link: '/packages/facades' },
       { text: 'Service Container', link: '/packages/container' },
       { text: 'Package Development', link: '/packages/development' },
+      { text: 'Fuse (Circuit Breaker)', link: '/packages/fuse' },
     ],
   },
   {
@@ -130,8 +131,8 @@ export default defineConfig({
       { text: 'Home', link: 'https://laravelv.github.io/' },
       { text: 'Guide', link: '/getting-started/installation', activeMatch: '^/(getting-started|the-basics|digging-deeper|security|frontend|packages|tutorials)/' },
       {
-        text: '0.x',
-        items: [{ text: '0.x (current)', link: '/' }],
+        text: 'v0.6.0',
+        items: [{ text: 'v0.6.0 (current)', link: '/' }],
       },
       { text: 'Benchmarks', link: 'https://github.com/laravelv/benchmark' },
     ],
@@ -142,7 +143,7 @@ export default defineConfig({
 
     outline: { level: [2, 3], label: 'On this page' },
 
-    socialLinks: [{ icon: 'github', link: 'https://github.com/laravelv/laravel' }],
+    socialLinks: [{ icon: 'github', link: 'https://github.com/laravelv/skeleton' }],
 
     footer: {
       message: 'Laravel V is open-sourced software licensed under the MIT license.',

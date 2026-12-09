@@ -32,7 +32,7 @@ npm run docs:build   # static output in docs/.vitepress/dist
   version selector are theme-global — do not add them per page.
 - V syntax highlighting comes from `docs/.vitepress/v.tmLanguage.json`;
   extend the grammar there, not inline.
-- Versions: `docs/public/versions.json` lists shipped versions (0.x now).
+- Versions: `docs/public/versions.json` lists shipped versions (v0.6.0 now).
   To cut a new major version: snapshot `docs/` per the VitePress
   [multi-version pattern](https://vitepress.dev/guide/multi-version),
   add the entry + a nav item in `config.mts`, and deploy.
