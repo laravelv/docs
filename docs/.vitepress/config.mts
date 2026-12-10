@@ -131,8 +131,8 @@ export default defineConfig({
       { text: 'Home', link: 'https://laravelv.github.io/' },
       { text: 'Guide', link: '/getting-started/installation', activeMatch: '^/(getting-started|the-basics|digging-deeper|security|frontend|packages|tutorials)/' },
       {
-        text: 'v0.6.0',
-        items: [{ text: 'v0.6.0 (current)', link: '/' }],
+        text: 'v0.7.0',
+        items: [{ text: 'v0.7.0 (current)', link: '/' }],
       },
       { text: 'Benchmarks', link: 'https://github.com/laravelv/benchmark' },
     ],
